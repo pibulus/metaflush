@@ -45,7 +45,7 @@ const config = {
         // page and reading the console, which no file-level check can do.
         "script-src": [
           "self",
-          "https://fleetcount.pibulus.deno.net",
+          "https://hits.madebypablo.app",
           "https://static.cloudflareinsights.com",
         ],
         "style-src": ["self", "unsafe-inline"],
@@ -54,7 +54,7 @@ const config = {
         "connect-src": [
           "self",
           "blob:",
-          "https://fleetcount.pibulus.deno.net",
+          "https://hits.madebypablo.app",
           "https://static.cloudflareinsights.com",
         ],
         "media-src": ["self", "blob:"],

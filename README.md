@@ -30,8 +30,7 @@ npm run check
 Four themes (clean / porcelain / kraft / lavender) via `html[data-theme]` + CSS vars.
 
 ## Deploy
-Self-hosted on a Raspberry Pi (`pibulus-os` `deploy_app.sh` node-build pattern).
-Target domain: **metaflush.app**.
+Self-hosted on **CHONK** (`pibulus.local` via `deploy_app.sh` + Cloudflare Tunnel) at **https://metaflush.app**. Slated to merge with `metasplash` into one `Flush / Stamp` metadata cartridge. Mascot source: `~/Projects/active/_shared-modules/mascot/`.
 
 ---
 Part of the drag-into-mascot micro-app family (DrShrink · metaflush · cryptkeep · iconmakeit).
