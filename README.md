@@ -1,5 +1,7 @@
 # metaflush 🧻
 
+![metaflush browser-side lossless EXIF and GPS metadata stripper](screenshots/hero.png)
+
 **Strip metadata, keep your privacy.** Drop a photo or file on the mascot and it
 wipes EXIF, GPS, camera/device info, and other tracking metadata — **losslessly**
 (no re-encode, your pixels are untouched), 100% in your browser. Nothing is uploaded.
