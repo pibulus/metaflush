@@ -11,6 +11,10 @@
       : ($page.error?.message ?? "Something clogged up.");
 </script>
 
+<svelte:head>
+  <meta name="robots" content="noindex, nofollow" />
+</svelte:head>
+
 <PageLayout title="metaflush — page not found">
   <div class="flex w-full flex-col items-center gap-6 text-center">
     <div class="h-40 w-40 sm:h-44 sm:w-44">

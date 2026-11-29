@@ -153,10 +153,37 @@
       document.body.classList.remove("modal-open");
     }
   }
+  const jsonLdScript =
+    '<script type="application/ld+json">' +
+    JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      name: "metaflush",
+      url: "https://metaflush.app/",
+      description:
+        "Strip EXIF, GPS, and tracking metadata from your photos and files — losslessly, 100% in your browser. Nothing is uploaded.",
+      applicationCategory: "UtilitiesApplication",
+      operatingSystem: "Any",
+      offers: {
+        "@type": "Offer",
+        price: "0",
+        priceCurrency: "USD",
+      },
+      creator: {
+        "@type": "Person",
+        name: "Pablo Alvarado",
+        url: "https://pibul.us",
+      },
+    }).replace(/</g, "\\u003c") +
+    "</scr" +
+    "ipt>";
 </script>
 
 <svelte:head>
   <title>metaflush — strip metadata client-side</title>
+  <link rel="canonical" href="https://metaflush.app/" />
+  <!-- eslint-disable-next-line svelte/no-at-html-tags -->
+  {@html jsonLdScript}
 </svelte:head>
 
 <svelte:window on:keydown={showOptions ? onOptionsKeydown : undefined} />
