@@ -47,11 +47,16 @@
 	align-items: center;
 }
 
-.mascot-container:focus,
-.mascot-container:active,
+.mascot-container:focus:not(:focus-visible),
+.mascot-container:active {
+	outline: none;
+	box-shadow: none;
+}
+
 .mascot-container:focus-visible {
-	outline: none !important;
-	box-shadow: none !important;
+	outline: 3px solid var(--ds-primary-color, #1e1714);
+	outline-offset: 4px;
+	border-radius: 16px;
 }
 
 .mascot-non-clickable {

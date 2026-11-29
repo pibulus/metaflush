@@ -118,7 +118,7 @@
   }
 
   .footer-heart {
-    color: var(--footer-heart-color, #ef4444);
+    color: var(--footer-heart-color, #b83b5e);
   }
 
   @media (prefers-reduced-motion: reduce) {

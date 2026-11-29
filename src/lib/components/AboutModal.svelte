@@ -187,7 +187,7 @@
       background 0.15s ease;
   }
   .x:hover {
-    background: #ef4444;
+    background: #b83b5e;
     transform: scale(1.08);
   }
   .x:active {

@@ -66,9 +66,9 @@
         <ThemeMascot theme={$theme} size="92px" />
       </div>
 
-      <h1 id="intro-title" class="title">
+      <h2 id="intro-title" class="title">
         metaflush's clean. <br /> keeps your location unseen.
-      </h1>
+      </h2>
 
       <div class="points">
         <p class="point">
@@ -137,7 +137,7 @@
       background 0.15s ease;
   }
   .x:hover {
-    background: #ef4444;
+    background: #b83b5e;
     transform: scale(1.08);
   }
   .x:active {

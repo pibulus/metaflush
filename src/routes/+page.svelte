@@ -525,7 +525,7 @@
   }
   .drop-sub {
     font-size: 0.85rem;
-    color: #8b8194;
+    color: #5c5266;
   }
 
   .result {
