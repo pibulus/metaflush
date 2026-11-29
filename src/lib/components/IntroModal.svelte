@@ -72,20 +72,20 @@
 
       <div class="points">
         <p class="point">
-          🎯 <strong>100% In-Browser</strong> — Your files are scrubbed right on your
-          device. Zero bytes ever upload to our server.
+          <strong>100% In-Browser.</strong> Files are scrubbed right on the
+          device. Zero bytes upload to any server.
         </p>
         <p class="point">
-          ⚡ <strong>Lossless Clearing</strong> — Direct binary chunk slicing removes
-          tags without re-encoding, preserving your pixels perfectly.
+          <strong>Lossless Clearing.</strong> Direct binary chunk slicing removes
+          tags without re-encoding, leaving pixels untouched.
         </p>
         <p class="point">
-          ✨ <strong>Clean Sharing</strong> — Easily strip GPS coordinates, camera
-          models, serial numbers, Photoshop history, and device markers.
+          <strong>Clean Sharing.</strong> Strip GPS coordinates, camera
+          models, serial numbers, Photoshop history, and device markers in one drop.
         </p>
       </div>
 
-      <p class="tagline">No logs, no tracking, just pure clean pixels.</p>
+      <p class="tagline">Zero logs, zero uploads. Clean pixels only.</p>
 
       <button type="button" class="cta" on:click={requestClose}>
         let's clean
